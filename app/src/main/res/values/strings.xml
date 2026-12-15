@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Decalque</string>
+    <string name="service_desc">Copia os pixels da tela para a memória do Decalque quando você toca em COPIAR TELA na notificação ou no botão de acessibilidade. Não salva na galeria e não lê o conteúdo dos apps.</string>
+</resources>
